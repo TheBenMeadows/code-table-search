@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/code-table-search/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/code-table-search)
+
 # code-table-search
 
 This repository holds an exact search for error-correcting codes that are invariant under a prescribed group of symmetries, and the BOINC application that runs the search on volunteer computers. The targets are the lower bounds in Andries Brouwer's tables of small codes over alphabets of 3, 4 and 5 symbols and over mixed binary/ternary alphabets, for lengths up to 16.
